@@ -1,0 +1,20 @@
+SHOT_ZONE_BASIC,SHOT_ZONE_AREA,SHOT_ZONE_RANGE,SHOT_TYPE,ATTEMPTS,MAKES,FG_PCT_ALLOWED,LEAGUE_FG_PCT,LEAGUE_POINTS_PER_SHOT,FG_PCT_VS_LEAGUE,POINTS_PER_SHOT_ALLOWED,POINTS_ALLOWED,SHOT_SELECTION_PCT
+Above the Break 3,Center(C),24+ ft.,3PT Field Goal,191,67,0.351,0.339,1.016,0.012,1.052,201,0.08
+Above the Break 3,Left Side Center(LC),24+ ft.,3PT Field Goal,312,118,0.378,0.353,1.058,0.025,1.135,354,0.131
+Above the Break 3,Right Side Center(RC),24+ ft.,3PT Field Goal,276,99,0.359,0.354,1.062,0.005,1.076,297,0.116
+In The Paint (Non-RA),Center(C),8-16 ft.,2PT Field Goal,126,53,0.421,0.463,0.927,-0.043,0.841,106,0.053
+In The Paint (Non-RA),Center(C),Less Than 8 ft.,2PT Field Goal,337,157,0.466,0.43,0.86,0.036,0.932,314,0.142
+In The Paint (Non-RA),Left Side(L),8-16 ft.,2PT Field Goal,41,19,0.463,0.46,0.921,0.003,0.927,38,0.017
+In The Paint (Non-RA),Right Side(R),8-16 ft.,2PT Field Goal,57,25,0.439,0.444,0.888,-0.005,0.877,50,0.024
+Left Corner 3,Left Side(L),24+ ft.,2PT Field Goal,1,0,0.0,0.333,0.667,-0.333,0.0,0,0.0
+Left Corner 3,Left Side(L),24+ ft.,3PT Field Goal,101,30,0.297,0.373,1.12,-0.076,0.891,90,0.043
+Mid-Range,Center(C),16-24 ft.,2PT Field Goal,28,13,0.464,0.396,0.793,0.068,0.929,26,0.012
+Mid-Range,Center(C),8-16 ft.,2PT Field Goal,21,4,0.19,0.426,0.851,-0.235,0.381,8,0.009
+Mid-Range,Left Side Center(LC),16-24 ft.,2PT Field Goal,23,12,0.522,0.407,0.814,0.115,1.043,24,0.01
+Mid-Range,Left Side(L),16-24 ft.,2PT Field Goal,26,6,0.231,0.402,0.805,-0.172,0.462,12,0.011
+Mid-Range,Left Side(L),8-16 ft.,2PT Field Goal,64,29,0.453,0.416,0.832,0.037,0.906,58,0.027
+Mid-Range,Right Side Center(RC),16-24 ft.,2PT Field Goal,27,12,0.444,0.374,0.747,0.071,0.889,24,0.011
+Mid-Range,Right Side(R),16-24 ft.,2PT Field Goal,17,4,0.235,0.372,0.745,-0.137,0.471,8,0.007
+Mid-Range,Right Side(R),8-16 ft.,2PT Field Goal,55,26,0.473,0.414,0.829,0.058,0.945,52,0.023
+Restricted Area,Center(C),Less Than 8 ft.,2PT Field Goal,559,374,0.669,0.658,1.315,0.011,1.338,748,0.235
+Right Corner 3,Right Side(R),24+ ft.,3PT Field Goal,114,29,0.254,0.359,1.078,-0.105,0.763,87,0.048

@@ -1,0 +1,19 @@
+SHOT_ZONE_BASIC,SHOT_ZONE_AREA,SHOT_ZONE_RANGE,SHOT_TYPE,ATTEMPTS,MAKES,JAZZ_FG_PCT,LEAGUE_FG_PCT,JAZZ_POINTS_PER_SHOT,LEAGUE_POINTS_PER_SHOT,FG_PCT_VS_LEAGUE,POINTS_PER_SHOT_VS_LEAGUE,SHOT_SELECTION_PCT
+Above the Break 3,Center(C),24+ ft.,3PT Field Goal,128,41,0.32,0.339,0.961,1.016,-0.018,-0.055,0.055
+Above the Break 3,Left Side Center(LC),24+ ft.,3PT Field Goal,341,130,0.381,0.353,1.144,1.058,0.029,0.086,0.147
+Above the Break 3,Right Side Center(RC),24+ ft.,3PT Field Goal,248,85,0.343,0.354,1.028,1.062,-0.011,-0.033,0.107
+In The Paint (Non-RA),Center(C),8-16 ft.,2PT Field Goal,164,84,0.512,0.463,1.024,0.927,0.049,0.098,0.071
+In The Paint (Non-RA),Center(C),Less Than 8 ft.,2PT Field Goal,342,166,0.485,0.43,0.971,0.86,0.056,0.111,0.148
+In The Paint (Non-RA),Left Side(L),8-16 ft.,2PT Field Goal,49,26,0.531,0.46,1.061,0.921,0.07,0.14,0.021
+In The Paint (Non-RA),Right Side(R),8-16 ft.,2PT Field Goal,54,22,0.407,0.444,0.815,0.888,-0.036,-0.073,0.023
+Left Corner 3,Left Side(L),24+ ft.,3PT Field Goal,160,61,0.381,0.373,1.144,1.12,0.008,0.024,0.069
+Mid-Range,Center(C),16-24 ft.,2PT Field Goal,21,5,0.238,0.396,0.476,0.793,-0.158,-0.317,0.009
+Mid-Range,Center(C),8-16 ft.,2PT Field Goal,22,10,0.455,0.426,0.909,0.851,0.029,0.058,0.01
+Mid-Range,Left Side Center(LC),16-24 ft.,2PT Field Goal,29,13,0.448,0.407,0.897,0.814,0.041,0.082,0.013
+Mid-Range,Left Side(L),16-24 ft.,2PT Field Goal,7,4,0.571,0.402,1.143,0.805,0.169,0.338,0.003
+Mid-Range,Left Side(L),8-16 ft.,2PT Field Goal,59,19,0.322,0.416,0.644,0.832,-0.094,-0.188,0.025
+Mid-Range,Right Side Center(RC),16-24 ft.,2PT Field Goal,24,8,0.333,0.374,0.667,0.747,-0.04,-0.08,0.01
+Mid-Range,Right Side(R),16-24 ft.,2PT Field Goal,7,4,0.571,0.372,1.143,0.745,0.199,0.398,0.003
+Mid-Range,Right Side(R),8-16 ft.,2PT Field Goal,72,40,0.556,0.414,1.111,0.829,0.141,0.283,0.031
+Restricted Area,Center(C),Less Than 8 ft.,2PT Field Goal,469,318,0.678,0.658,1.356,1.315,0.02,0.041,0.203
+Right Corner 3,Right Side(R),24+ ft.,3PT Field Goal,118,33,0.28,0.359,0.839,1.078,-0.08,-0.239,0.051
